@@ -14,6 +14,10 @@ and NVIDIA GPU information.
 - NVIDIA GPU usage, memory, power consumption, and running processes.
 - Optional temperature indicator in the GNOME top bar.
 
+## Screenshot
+<img width="331" height="205" alt="image" src="https://github.com/user-attachments/assets/a7c88c47-dc4a-442f-b576-5c1edf621424" />
+
+
 ## Installation
 
 Install the required packages on Ubuntu:
