@@ -1,0 +1,7 @@
+{
+  "uuid": "laptop-temp@laptop-monitor",
+  "name": "Laptop Temp",
+  "description": "Muestra temperatura de CPU y GPU en la barra superior",
+  "shell-version": ["46", "47", "48", "49"],
+  "version": 1
+}
