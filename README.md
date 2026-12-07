@@ -70,3 +70,13 @@ Temperatures are updated every two seconds. A notification is
 displayed when the CPU reaches 85 °C or the GPU reaches 80 °C.
 
 These temperature limits can be changed in `extension.js`.
+
+## License
+
+Copyright (c) 2026 Emmanuel León López.
+
+Free for personal, educational, and permitted noncommercial use.
+
+Other commercial uses require a separate commercial license.
+
+See [LICENSE](LICENSE) for details.
